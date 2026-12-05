@@ -1,1 +1,17 @@
-
+# SEO fix (Dec 5, 2026): unprefixed URLs serve empty JS shells; the rendered pages live under /en/.
+/ /en/ 301!
+/about/ /en/about/ 301!
+/behind-the-wheel/ /en/behind-the-wheel/ 301!
+/booking-policy/ /en/booking-policy/ 301!
+/drivers-improvement/ /en/drivers-improvement/ 301!
+/drivers-manual/ /en/drivers-manual/ 301!
+/driving-school-richmond-va/ /en/driving-school-richmond-va/ 301!
+/faq/ /en/faq/ 301!
+/holiday-behind-the-wheel/ /en/holiday-behind-the-wheel/ 301!
+/news/ /en/news/ 301!
+/online-training/ /en/online-training/ 301!
+/re-examination/ /en/re-examination/ 301!
+/registration/ /en/registration/ 301!
+/resources/ /en/resources/ 301!
+/45-hour-practice-partner/ /en/45-hour-practice-partner/ 301!
+/virginia-driver-license-18-20/ /en/virginia-driver-license-18-20/ 301!

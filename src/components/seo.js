@@ -178,7 +178,13 @@ function SEO({ description, lang, meta, noindex, title }) {
       <link rel="alternate" hrefLang="x-default" href={localizePath("en")} />
       {!noindex && (
         <script type="application/ld+json">
-          {JSON.stringify(businessStructuredData)}
+          {JSON.stringify({
+            ...businessStructuredData,
+            url:
+              lang === "es"
+                ? "https://abigailsdrivingschool.com/es/"
+                : "https://abigailsdrivingschool.com/en/",
+          })}
         </script>
       )}
     </Helmet>

@@ -7,7 +7,7 @@ import "../components/PopularCourses.css"
 export default function ReExaminationPage() {
   const intl = useIntl()
   const es = intl.locale === "es"
-  const title = es ? "Clases presenciales" : "In-Person Classes"
+  const title = es ? "Curso de Re-Examen en Richmond, VA \u2014 Clase del Manual del Conductor (3X Fail)" : "Re-Examination Course in Richmond, VA \u2014 3X Fail Driver's Manual Class"
   const options = es ? [
     ["Clase entre semana", "$175", "Inglés o español", "Lunes a viernes, 9 a. m.–5 p. m.", "Reservar clase entre semana", "Zuhra"],
     ["Clase de fin de semana", "$250", "Español", "Sábado o domingo, desde las 10 a. m.", "Reservar clase de fin de semana", "Ileana"],
