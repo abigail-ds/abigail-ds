@@ -36,7 +36,6 @@ const News = ({ intl }) => {
       }
     }
   `)
-  const path = typeof window !== "undefined" ? window.location.pathname : ""
   return (
     <Layout>
       <SEO
@@ -46,7 +45,7 @@ const News = ({ intl }) => {
       />
       <Paragraph
         title={intl.formatMessage({ id: "news.title" })}
-        message={path.match("/en/") ? data.news.html : data.newsEs.html}
+        message={intl.locale === "es" ? data.newsEs.html : data.news.html}
       />
     </Layout>
   )

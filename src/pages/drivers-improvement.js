@@ -13,12 +13,12 @@ const DriversImprovement = ({ intl }) => {
       ? {
           title: "Curso de Mejora del Conductor en Richmond, VA | Clínica de 8 horas",
           description:
-            "Clínica en línea de mejora del conductor de 8 horas en Richmond, VA para requisitos del DMV, la corte, el seguro o asistencia voluntaria. Con licencia del DMV; la finalización se reporta en 24 horas.",
+            "Clínica en línea de mejora del conductor de 8 horas en Richmond, VA, por $98.33 en total, para requisitos de la corte o el DMV, puntos de manejo seguro o seguro. Licensed by DMV.",
         }
       : {
           title: "Driver Improvement Clinic in Richmond, VA — 8-Hour Course",
           description:
-            "Online 8-hour Driver Improvement Clinic in Richmond, VA for DMV, court, insurance, and voluntary attendance. DMV-licensed; completion reported to the DMV within 24 hours.",
+            "Online 8-hour Virginia Driver Improvement Clinic from a Richmond school — $98.33 total. Court, DMV, safe-driving points, or insurance. Licensed by DMV.",
         }
   const data = useStaticQuery(graphql`
     query {
@@ -44,7 +44,6 @@ const DriversImprovement = ({ intl }) => {
       }
     }
   `)
-  const path = typeof window !== "undefined" ? window.location.pathname : ""
   return (
     <Layout>
       <SEO
@@ -53,21 +52,28 @@ const DriversImprovement = ({ intl }) => {
         description={seo.description}
       />
       <CardRender
-        pagetitle={intl.formatMessage({ id: "drivers_improvement.pagetitle" })}
-        message={intl.formatMessage({ id: "drivers_improvement.message" })}
+        pagetitle={
+          intl.locale === "es"
+            ? "Clínica de mejora del conductor de Virginia — en línea"
+            : "Virginia Driver Improvement Clinic — Online"
+        }
+        message={
+          intl.locale === "es"
+            ? "Curso en línea de 8 horas por $98.33 en total, con ayuda real en español desde Richmond."
+            : "8-hour online course, $98.33 total, with real English and Spanish help from Richmond."
+        }
       />
       <CourseInfo
         style={{ marginBottom: "50px" }}
         message={
-          path.match("/en/") ? data.driversImp.html : data.driversImpEs.html
+          intl.locale === "es" ? data.driversImpEs.html : data.driversImp.html
         }
-        path={path}
         title={
-          path.match("/en/")
-            ? data.driversImp.frontmatter.string
-            : data.driversImpEs.frontmatter.string
+          intl.locale === "es"
+            ? data.driversImpEs.frontmatter.string
+            : data.driversImp.frontmatter.string
         }
-        enrollUrl="https://online.abigailsdrivingschool.com/enroll/va-driver-improvement"
+        enrollUrl="https://online.abigailsdrivingschool.com/enroll/va-driver-improvement?utm_source=abigailsdrivingschool.com&utm_medium=website&utm_campaign=driver_improvement_page&utm_content=bottom_button"
         enrollLabel={intl.formatMessage({ id: "button.enroll" })}
       />
     </Layout>

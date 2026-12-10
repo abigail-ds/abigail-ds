@@ -53,7 +53,6 @@ const IndexPage = () => {
     }
   `)
 
-  const path = typeof window !== "undefined" ? window.location.pathname : ""
   return (
     <Layout>
       <Hero
@@ -72,7 +71,7 @@ const IndexPage = () => {
           <div class="col s12 m12 l5">
             <Paragraph
               title={intl.formatMessage({ id: "home.pagetitle" })}
-              message={path.match("/es/") ? data.homeEs.html : data.home.html}
+              message={intl.locale === "es" ? data.homeEs.html : data.home.html}
             />
             <Image
               alt="Accreditation emblem for Abigail's Driving School"

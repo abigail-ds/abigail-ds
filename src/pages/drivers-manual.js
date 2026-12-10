@@ -23,7 +23,7 @@ const DriversManual = ({ intl }) => {
   const data = useStaticQuery(graphql`
     query {
       driversManual: markdownRemark(
-        fileAbsolutePath: { regex: "/virginia-drivers-manual/" }
+        fileAbsolutePath: { regex: "/drivers-manual.2021-02-09-virginia-drivers-manual/" }
       ) {
         frontmatter {
           title
@@ -44,7 +44,6 @@ const DriversManual = ({ intl }) => {
       }
     }
   `)
-  const path = typeof window !== "undefined" ? window.location.pathname : ""
   return (
     <Layout>
       <SEO
@@ -60,15 +59,14 @@ const DriversManual = ({ intl }) => {
       <CourseInfo
         style={{ marginBottom: "50px" }}
         message={
-          path.match("/en/")
-            ? data.driversManual.html
-            : data.driversManualEs.html
+          intl.locale === "es"
+            ? data.driversManualEs.html
+            : data.driversManual.html
         }
-        path={path}
         title={
-          path.match("/en/")
-            ? data.driversManual.frontmatter.string
-            : data.driversManualEs.frontmatter.string
+          intl.locale === "es"
+            ? data.driversManualEs.frontmatter.string
+            : data.driversManual.frontmatter.string
         }
         enrollUrl="https://online.abigailsdrivingschool.com/enroll/driver-manual"
         enrollLabel={intl.formatMessage({ id: "button.enroll" })}
