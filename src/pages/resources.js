@@ -19,18 +19,9 @@ const copy = {
         blurb: "Traffic attorneys and legal help in the Richmond area.",
         listings: [
           {
-            name: "Sample Law Firm",
-            phone: "(804) 555-0100",
-            url: "https://example.com",
-            note: "Example listing — replace with your referral.",
-            sample: true,
-          },
-          {
-            name: "Sample Traffic Attorney",
-            phone: "(804) 555-0101",
-            url: "https://example.com",
-            note: "Example listing — replace with your referral.",
-            sample: true,
+            name: "Paul F. Fantl, PC",
+            phone: "(804) 714-2516",
+            note: "Traffic and criminal defense attorney in Richmond — reckless driving, DUI/DWI, and traffic cases in Chesterfield County, Richmond, and Henrico. 7033 Old Jahnke Rd, Richmond, VA 23225.",
           },
         ],
       },
@@ -96,18 +87,9 @@ const copy = {
         blurb: "Abogados de tráfico y ayuda legal en el área de Richmond.",
         listings: [
           {
-            name: "Firma de abogados (ejemplo)",
-            phone: "(804) 555-0100",
-            url: "https://example.com",
-            note: "Listado de ejemplo — reemplácelo con su referido.",
-            sample: true,
-          },
-          {
-            name: "Abogado de tráfico (ejemplo)",
-            phone: "(804) 555-0101",
-            url: "https://example.com",
-            note: "Listado de ejemplo — reemplácelo con su referido.",
-            sample: true,
+            name: "Paul F. Fantl, PC",
+            phone: "(804) 714-2516",
+            note: "Abogado de defensa de tráfico y penal en Richmond — conducción imprudente, DUI/DWI y casos de tráfico en el condado de Chesterfield, Richmond y Henrico. 7033 Old Jahnke Rd, Richmond, VA 23225.",
           },
         ],
       },
