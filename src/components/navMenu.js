@@ -15,6 +15,7 @@ const NavMenu = props => {
     <Link to="/behind-the-wheel">{spanish ? "MANEJO PRÁCTICO" : "BEHIND THE WHEEL"}</Link>
     <Link to="/resources">{props.resources}</Link>
     <Link to="/45-hour-practice-partner">{props.practice}</Link>
+    <Link to="/driving-lessons-midlothian">{props.midlothian}</Link>
     <Link className="btn" to="/news">
       News
     </Link>

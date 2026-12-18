@@ -49,6 +49,9 @@ const MobileMenu = props => {
           practice={intl.formatMessage({
             id: "home.menu_items.practice",
           })}
+          midlothian={intl.formatMessage({
+            id: "home.menu_items.midlothian",
+          })}
         />
         <div
           style={{ marginTop: "10px" }}
