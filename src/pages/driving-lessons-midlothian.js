@@ -6,7 +6,7 @@ import "./driving-lessons-midlothian.css"
 
 const BOOKING_URL = "https://abigailsdrivingschoolonline.setmore.com/mohamed"
 const APPLICATION_URL =
-  "https://docs.google.com/forms/d/e/1FAIpQLSeRHbtyf-rGsrELoHaLV27Mb1c7vl2U1vsa1FHka-EU0wuoRg/viewform"
+  "https://docs.google.com/forms/d/e/1FAIpQLScXeMOKfhj6RdZcUlfUTejsfoWxUZFfexYRZF6HwSI7wQ17pg/viewform"
 
 const SUMMARY_KEYS = [1, 2, 3, 4]
 const WHO_KEYS = [1, 2, 3]
