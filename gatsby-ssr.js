@@ -12,7 +12,7 @@ exports.onRenderBody = ({ setHeadComponents }) => {
     React.createElement("script", {
       key: "google-analytics-config",
       dangerouslySetInnerHTML: {
-        __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${id}',{page_location:window.location.origin+window.location.pathname});`,
+        __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${id}',{page_location:window.location.origin+window.location.pathname+window.location.search});`,
       },
     }),
   ])

@@ -5,8 +5,12 @@ export default function ProgramHelp({ program }) {
   const spanish = useIntl().locale === "es"
   const phone = spanish ? "+17036378250" : "+18048237730"
   const track = method => {
-    if (typeof window !== "undefined" && window.dataLayer) {
-      window.dataLayer.push({ event: "program_contact_click", program, method, language: spanish ? "es" : "en" })
+    if (typeof window === "undefined") return
+    const parameters = { program, method, language: spanish ? "es" : "en" }
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "program_contact_click", parameters)
+    } else if (window.dataLayer) {
+      window.dataLayer.push({ event: "program_contact_click", ...parameters })
     }
   }
   return <div className="program-help">

@@ -7,11 +7,12 @@ const enrollmentUrl =
   "https://online.abigailsdrivingschool.com/?utm_source=abigailsdrivingschool.com&utm_medium=website&utm_campaign=richmond_driving_school"
 
 const trackAction = action => {
-  if (typeof window !== "undefined" && window.dataLayer) {
-    window.dataLayer.push({
-      event: "contact_action",
-      contact_action: action,
-    })
+  if (typeof window === "undefined") return
+  const parameters = { contact_action: action }
+  if (typeof window.gtag === "function") {
+    window.gtag("event", "contact_action", parameters)
+  } else if (window.dataLayer) {
+    window.dataLayer.push({ event: "contact_action", ...parameters })
   }
 }
 
