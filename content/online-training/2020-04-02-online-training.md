@@ -26,6 +26,8 @@ An 8-hour course for individuals who need to complete the Virginia Driver's Manu
 
 **Tuition: $149 · Processing: $5.22 · Checkout total: $154.22**
 
+**New rule for students under 21:** you must show proof that you already completed the classroom part of driver education before taking this course. Without that proof, you are not eligible. This does not apply if you are 21 or older.
+
 <div class="course-actions"><a class="course-enroll-button" href="https://online.abigailsdrivingschool.com/enroll/driver-manual?utm_source=abigailsdrivingschool.com&amp;utm_medium=website&amp;utm_campaign=course_catalog&amp;utm_content=three_time_fail">Enroll Now</a> <a class="course-learn-button" href="https://online.abigailsdrivingschool.com/courses/drivers-manual?utm_source=abigailsdrivingschool.com&amp;utm_medium=website&amp;utm_campaign=course_catalog&amp;utm_content=three_time_fail">Learn More</a> <a class="course-learn-button" href="/en/re-examination/">Prefer an in-person class?</a></div>
 
 ---
@@ -87,7 +89,9 @@ Review course requirements, available course languages and the final checkout to
 
 ## Book your driver-education final exam
 
-**Free for students enrolled in online driver education.** One student per one-hour appointment on the **last Monday of each month** at **5 p.m. or 6 p.m. Eastern**, subject to published availability. Available dates: **December 28, 2026**.
+The online classroom course still ends with a final exam taken in person — that has not changed. You do the coursework online, then you come in and sit for the final exam.
+
+**Free for students enrolled in online driver education.** One student per one-hour appointment on the **last Monday of each month** at **5 p.m. or 6 p.m. Eastern**, subject to published availability. Available dates: **January 25, 2027**.
 
 **Location:** 6802 Paragon Pl, Suite 410, Richmond, VA 23230. Complete your online coursework and confirm exam eligibility with the school before attending. This booking is for the classroom final exam.
 

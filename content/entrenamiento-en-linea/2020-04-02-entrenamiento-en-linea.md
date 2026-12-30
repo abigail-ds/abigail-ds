@@ -26,6 +26,8 @@ Curso de 8 horas para quienes deben completar el Curso del Manual del Conductor 
 
 **Curso: $149 · Procesamiento: $5.22 · Total al pagar: $154.22**
 
+**Regla nueva para estudiantes menores de 21 años:** debe mostrar prueba de que ya completó la parte teórica de la educación vial antes de tomar este curso. Sin esa prueba, no es elegible. Esto no aplica si tiene 21 años o más.
+
 <div class="course-actions"><a class="course-enroll-button" href="https://online.abigailsdrivingschool.com/enroll/driver-manual?utm_source=abigailsdrivingschool.com&amp;utm_medium=website&amp;utm_campaign=course_catalog&amp;utm_content=three_time_fail">Inscríbase ahora</a> <a class="course-learn-button" href="https://online.abigailsdrivingschool.com/courses/drivers-manual?utm_source=abigailsdrivingschool.com&amp;utm_medium=website&amp;utm_campaign=course_catalog&amp;utm_content=three_time_fail">Más información</a> <a class="course-learn-button" href="/es/re-examination/">¿Prefiere una clase presencial?</a></div>
 
 ---
@@ -87,7 +89,9 @@ Revise los requisitos, los idiomas disponibles del curso y el total al pagar. Ab
 
 ## Reserve su examen final de educación vial
 
-**Sin costo para estudiantes inscritos en educación vial en línea.** Citas individuales de una hora el **último lunes de cada mes**, a las **5 p. m. o 6 p. m., hora del Este**, según las fechas publicadas. Fechas disponibles: **28 de diciembre de 2026**.
+El curso teórico en línea sigue terminando con un examen final presencial — eso no ha cambiado. Usted hace el curso en línea y luego viene en persona a presentar el examen final.
+
+**Sin costo para estudiantes inscritos en educación vial en línea.** Citas individuales de una hora el **último lunes de cada mes**, a las **5 p. m. o 6 p. m., hora del Este**, según las fechas publicadas. Fechas disponibles: **25 de enero de 2027**.
 
 **Lugar:** 6802 Paragon Pl, Suite 410, Richmond, VA 23230. Complete su curso en línea y confirme con la escuela que puede presentar el examen antes de asistir. Esta reserva es para el examen final del curso teórico.
 

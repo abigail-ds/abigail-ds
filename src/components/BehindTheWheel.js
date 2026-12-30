@@ -43,10 +43,6 @@ const BehindTheWheel = ({ fullPage = false }) => {
         <strong>{spanish ? "Las reservas están abiertas ahora." : "Booking is open now."}</strong>{" "}
         {spanish ? "Las lecciones individuales se reservan al instante en Setmore. Los programas de varias sesiones comienzan con una solicitud: confirmamos los requisitos y luego coordinamos su horario de sesiones con usted." : "Single lessons book instantly in Setmore. Multi-session programs start with an application: we confirm eligibility, then coordinate your session schedule with you."}
       </p>
-      <p className="popular-courses-intro">
-        {intl.formatMessage({ id: "home.holiday_btw_intro" })}{" "}
-        <Link to="/holiday-behind-the-wheel">{intl.formatMessage({ id: "home.holiday_btw_link" })}</Link>
-      </p>
       <div className="popular-courses-grid">
         {courses.map(([name, price, detail], index) => (
           <article className="popular-course-card" key={name}>
