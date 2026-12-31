@@ -9,9 +9,11 @@ export default function ReExaminationPage() {
   const es = intl.locale === "es"
   const title = es ? "Curso de Re-Examen en Richmond, VA \u2014 Clase del Manual del Conductor (3X Fail)" : "Re-Examination Course in Richmond, VA \u2014 3X Fail Driver's Manual Class"
   const options = es ? [
+    ["Curso en línea", "$154.22", "Inglés o español", "8 horas en línea, a su propio ritmo — certificado por correo electrónico al terminar", "INSCRÍBASE AHORA", "online"],
     ["Clase entre semana", "$175", "Inglés o español", "Lunes a viernes, 9 a. m.–5 p. m.", "Reservar clase entre semana", "Zuhra"],
     ["Clase de fin de semana", "$250", "Español", "Sábado o domingo, desde las 10 a. m.", "Reservar clase de fin de semana", "Ileana"],
   ] : [
+    ["Online course", "$154.22", "English or Spanish", "8 hours online, at your own pace — certificate emailed when you finish", "ENROLL NOW", "online"],
     ["Weekday class", "$175", "English or Spanish", "Monday–Friday, 9 a.m.–5 p.m.", "Book weekday class", "Zuhra"],
     ["Weekend class", "$250", "Spanish", "Saturday or Sunday, starting at 10 a.m.", "Book weekend class", "Ileana"],
   ]
@@ -20,7 +22,7 @@ export default function ReExaminationPage() {
     Ileana: "https://abigailsdrivingschoolonline.setmore.com/services/bbe15b9f-3d47-4689-ad85-29f7b2d0fce1",
   }
   return <Layout>
-    <SEO lang={intl.locale} title={title} description={es ? "Clases presenciales de mejora del conductor y reexamen en Richmond. Compare opciones entre semana y los fines de semana." : "In-person Driver Improvement and Re-Examination classes in Richmond. Compare weekday and weekend class options."} />
+    <SEO lang={intl.locale} title={title} description={es ? "Curso de reexamen (3X Fail) del Manual del Conductor en Richmond, VA: curso en línea de 8 horas por $154.22 en total, o clases presenciales entre semana y fines de semana." : "Re-Examination (3X Fail) Driver's Manual course in Richmond, VA: take the 8-hour course online for $154.22 total, or choose an in-person weekday or weekend class."} />
     <section className="popular-courses" aria-labelledby="re-examination-title">
       <p className="popular-courses-kicker">RICHMOND, VA</p>
       <h1 id="re-examination-title">{title}</h1>
@@ -28,14 +30,14 @@ export default function ReExaminationPage() {
       <h2>{es ? "Mejora del conductor presencial" : "In-Person Driver Improvement"}</h2>
       <p className="popular-courses-intro">{es ? "Curso de 8 horas de mejora del conductor. Comuníquese con nosotros para confirmar fechas, precio, idioma y el curso indicado en su aviso del DMV o tribunal." : "Eight-hour Driver Improvement course. Contact us to confirm available dates, tuition, language and the course required by your DMV or court notice."}</p>
       <a className="popular-course-enroll" href="tel:+18042563147">{es ? "CONSULTAR CLASES PRESENCIALES" : "ASK ABOUT IN-PERSON CLASSES"}</a>
-      <h2 style={{ marginTop: "40px" }}>{es ? "Reexamen presencial" : "In-Person Re-Examination"}</h2>
-      <p className="popular-courses-intro">{es ? "¿Reprobó el examen de conocimientos del DMV de Virginia tres veces? Compare estas opciones del curso de 8 horas del Manual del Conductor y elija la que se adapte a su horario." : "Failed the Virginia DMV knowledge exam three times? Compare these eight-hour Driver’s Manual course options and choose what fits your schedule."}</p>
+      <h2 style={{ marginTop: "40px" }}>{es ? "Reexamen — sus opciones" : "Re-Examination — Your Options"}</h2>
+      <p className="popular-courses-intro">{es ? "¿Reprobó el examen de conocimientos del DMV de Virginia tres veces? Compare las opciones del curso de 8 horas del Manual del Conductor — en línea o presencial — y elija la que se adapte a su horario." : "Failed the Virginia DMV knowledge exam three times? Compare the eight-hour Driver’s Manual course options — online or in person — and choose what fits your schedule."}</p>
       <div className="popular-courses-grid">
         {options.map(([name, price, language, schedule, action, instructor]) => <article className="popular-course-card" key={instructor}>
           <p className="popular-course-price">{price}</p>
           <h2 style={{ fontSize: "1.5rem" }}>{name}</h2>
           <p><strong>{language}</strong><br />{schedule}</p>
-          <a className="popular-course-enroll" href={instructor === "online" ? "https://online.abigailsdrivingschool.com/enroll/driver-manual" : bookingLinks[instructor]}>{action}</a>
+          <a className="popular-course-enroll" href={instructor === "online" ? "https://online.abigailsdrivingschool.com/enroll/driver-manual?utm_source=abigailsdrivingschool.com&utm_medium=website&utm_campaign=re_examination_page&utm_content=online_card" : bookingLinks[instructor]}>{action}</a>
         </article>)}
       </div>
       <h2 style={{ marginTop: "40px" }}>{es ? "Clases por cita" : "Classes by appointment"}</h2>
